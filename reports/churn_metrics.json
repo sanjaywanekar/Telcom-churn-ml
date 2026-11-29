@@ -1,0 +1,35 @@
+{
+  "final_model": "Logistic regression",
+  "threshold": 0.2,
+  "break_even_probability": 0.2222222222222222,
+  "f1_threshold": 0.35,
+  "models_compared": [
+    "Logistic regression",
+    "Random forest",
+    "Gradient boosting",
+    "HistGradientBoosting",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "final_key": "FINAL: Logistic regression",
+  "test_prediction_file": "reports/tables/test_predictions.csv",
+  "n_rows": 7043,
+  "n_train": 5634,
+  "n_test": 1409,
+  "churn_rate_train": 0.2653532126375577,
+  "churn_rate_test": 0.2654364797728886,
+  "test_roc_auc": 0.8437830995375752,
+  "test_pr_auc": 0.6475481349045932,
+  "assumptions": {
+    "offer_cost": 20.0,
+    "customer_value": 300.0,
+    "save_rate": 0.3
+  },
+  "confusion_at_threshold": {
+    "tn": 677,
+    "fp": 358,
+    "fn": 48,
+    "tp": 326
+  },
+  "synthetic_data_warning": "Results from data/sample are made up; never quote them."
+}

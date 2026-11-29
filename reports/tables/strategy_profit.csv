@@ -1,0 +1,5 @@
+strategy,customers_contacted,churners_reached,profit_per_1000_customers
+Contact nobody,0,0,0.0
+Contact everybody,1409,374,3889.283179559972
+"Model, default threshold 0.50",296,193,8126.330731014904
+"Model, chosen threshold 0.20",684,326,11114.265436479773

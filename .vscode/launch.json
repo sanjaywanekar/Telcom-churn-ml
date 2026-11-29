@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {"name": "0. Generate synthetic sample data", "type": "debugpy", "request": "launch", "module": "src.generate_sample_data", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "1. EDA (charts + statistics)", "type": "debugpy", "request": "launch", "module": "src.eda", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "2. Train (fast smoke test)", "type": "debugpy", "request": "launch", "module": "src.train", "args": ["--fast"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "3. Train (full: GridSearchCV)", "type": "debugpy", "request": "launch", "module": "src.train", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "4. Score example customers", "type": "debugpy", "request": "launch", "module": "src.predict", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "5. Dashboard (Streamlit)", "type": "debugpy", "request": "launch", "module": "streamlit", "args": ["run", "app/dashboard.py"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "6. A/B test planner", "type": "debugpy", "request": "launch", "module": "src.abtest", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+        {"name": "Run tests", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["tests", "-q"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+    ]
+}
