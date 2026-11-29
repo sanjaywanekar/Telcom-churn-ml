@@ -2,7 +2,7 @@
 
 Predict which telecom customers are likely to leave, check that the probabilities can be trusted, and decide who should receive a retention offer. Includes a Streamlit dashboard with a customer scoring form, SHAP explanations and an A/B test planner.
 
-**Live demo:** [add your Streamlit link here]
+**Live demo:** [https://telcom-churn-ml.streamlit.app/]
 
 `Python` `pandas` `scikit-learn` `XGBoost` `LightGBM` `SHAP` `SciPy` `Streamlit` `Plotly`
 
